@@ -1,0 +1,4 @@
+import React from 'react'
+import s from '../Portfolio.module.css'
+const groups=[['Back-end',['Python','FastAPI','SQL','SQLAlchemy','PostgreSQL']],['Front-end',['HTML','CSS','JavaScript','React','TypeScript','Next.js']],['Ferramentas e práticas',['Git','GitHub','Docker','Poetry','Pytest','CI/CD']],['Competências comportamentais',['Comunicação','Atenção aos detalhes','Aprendizado contínuo','Trabalho em equipe','Abertura a feedbacks']]]
+export default function Skills(){return <section id="habilidades" className={s.section}><p className={s.eyebrow}>TECNOLOGIAS E COMPETÊNCIAS</p><h2>Habilidades</h2><p className={s.intro}>Conhecimentos em desenvolvimento e aprofundamento através de projetos práticos.</p><div className={s.grid}>{groups.map(([title,items])=><article key={title} className={s.skill}><h3>{title}</h3><ul className={s.tags}>{items.map(i=><li key={i}>{i}</li>)}</ul></article>)}</div></section>}

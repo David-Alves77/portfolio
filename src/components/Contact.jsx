@@ -1,0 +1,3 @@
+import React from 'react'
+import s from '../Portfolio.module.css'
+export default function Contact(){return <section id="contato" className={s.section}><div className={s.contact}><p className={s.eyebrow}>VAMOS CONVERSAR</p><h2>Contato</h2><p>Estou aberto a oportunidades de estágio e posições iniciais em desenvolvimento de software.</p><div className={s.actions}><a className={s.primary} href="https://github.com/David-Alves77" target="_blank" rel="noreferrer">GitHub ↗</a><a className={s.secondary} href="https://www.linkedin.com/in/david-alves-bordin-92a6b/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></section>}
