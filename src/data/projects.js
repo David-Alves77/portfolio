@@ -29,6 +29,30 @@ export const projects = [
     "image": "tarefas"
   },
   {
+    "title": "Processamento assíncrono",
+    "kind": "BACK-END · FILAS",
+    "description": "Prática acadêmica de integração entre API FastAPI e worker Celery, utilizando Redis como broker. Envio de tarefas com resposta HTTP 202 e processamento em segundo plano testado localmente.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "Celery",
+      "Redis"
+    ],
+    "image": "celery"
+  },
+  {
+    "title": "API REST com autenticação",
+    "kind": "BACK-END · SEGURANÇA",
+    "description": "Exercício de gerenciamento de tarefas com operações CRUD, autenticação HTTP Basic, validação de dados e paginação. Projeto acadêmico em revisão.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "HTTP Basic"
+    ],
+    "image": "auth"
+  },
+  {
     "title": "Blog de Tecnologia",
     "kind": "FRONT-END · WEB",
     "description": "Blog de artigos sobre tecnologia, com interface responsiva, testes e integração contínua.",
@@ -43,20 +67,6 @@ export const projects = [
     "image": "blog"
   },
   {
-    "title": "Diário de Bordo",
-    "kind": "FRONT-END · PWA",
-    "description": "Aplicação para registrar atividades diárias, com armazenamento local e suporte offline.",
-    "tech": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "Service Worker"
-    ],
-    "repo": "https://github.com/David-Alves77/diario-de-bordo-pwa",
-    "demo": "https://david-alves77.github.io/diario-de-bordo-pwa/",
-    "image": "diario"
-  },
-  {
     "title": "Sistema de Pedidos",
     "kind": "FRONT-END · ARQUITETURA",
     "description": "Três aplicações independentes integradas em um sistema de pedidos, com componentes remotos e comunicação por eventos.",
@@ -68,19 +78,5 @@ export const projects = [
     ],
     "repo": "https://github.com/David-Alves77/micro-frontends-pedidos",
     "image": "pedidos"
-  },
-  {
-    "title": "Lista de Tarefas",
-    "kind": "FRONT-END · TESTES",
-    "description": "Aplicação com componentes reutilizáveis, hook personalizado e seis testes automatizados distribuídos em três suítes.",
-    "tech": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Jest",
-      "React Testing Library"
-    ],
-    "repo": "https://github.com/David-Alves77/lista-tarefas-next",
-    "image": "lista"
   }
 ]
