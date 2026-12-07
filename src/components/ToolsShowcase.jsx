@@ -40,7 +40,7 @@ export default function ToolsShowcase({lang,t}){
      section.current.style.height=(Math.max(sticky.current.offsetHeight,window.innerHeight-top)+travel+2)+'px'
      schedule()
    }
-   const ro=new ResizeObserver(measure);ro.observe(viewport.current);ro.observe(sticky.current)
+   const ro=new ResizeObserver(measure);ro.observe(viewport.current);ro.observe(sticky.current);ro.observe(track.current)
    window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',measure);media.addEventListener('change',measure)
    measure()
    return()=>{cancelAnimationFrame(frame);ro.disconnect();window.removeEventListener('scroll',schedule);window.removeEventListener('resize',measure);media.removeEventListener('change',measure)}
