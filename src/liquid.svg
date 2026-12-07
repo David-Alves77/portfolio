@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
 <defs>
- <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#241623"/><stop offset=".5" stop-color="#100e16"/><stop offset="1" stop-color="#222739"/></linearGradient>
- <linearGradient id="rose"><stop stop-color="#201722"/><stop offset=".3" stop-color="#744253"/><stop offset=".56" stop-color="#3f283d"/><stop offset=".8" stop-color="#ab6576"/><stop offset="1" stop-color="#1f1d32"/></linearGradient>
- <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#161420"/><stop offset=".33" stop-color="#59627e"/><stop offset=".65" stop-color="#292941"/><stop offset="1" stop-color="#0b101c"/></linearGradient>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18192d"/><stop offset=".5" stop-color="#0e1120"/><stop offset="1" stop-color="#222739"/></linearGradient>
+ <linearGradient id="rose"><stop stop-color="#1a2036"/><stop offset=".3" stop-color="#343e84"/><stop offset=".56" stop-color="#302452"/><stop offset=".8" stop-color="#6764c7"/><stop offset="1" stop-color="#262044"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#161420"/><stop offset=".33" stop-color="#425f9a"/><stop offset=".65" stop-color="#292941"/><stop offset="1" stop-color="#0b101c"/></linearGradient>
  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="20"/></filter>
  <filter id="haze" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="45"/></filter>
- <radialGradient id="shade"><stop offset="0" stop-color="#100e16" stop-opacity=".12"/><stop offset="1" stop-color="#08080e" stop-opacity=".65"/></radialGradient>
+ <radialGradient id="shade"><stop offset="0" stop-color="#0e1120" stop-opacity=".12"/><stop offset="1" stop-color="#08080e" stop-opacity=".65"/></radialGradient>
 </defs>
 <rect width="1600" height="1000" fill="url(#base)"/>
 <g fill="none" stroke-linecap="round" filter="url(#haze)" opacity=".8">
@@ -15,12 +15,12 @@
  <path d="M-130 390C80 600 220 140 500 400S740 950 1040 1040" stroke="url(#blue)" stroke-width="125"/>
 </g>
 <g fill="none" stroke-linecap="round" filter="url(#soft)" opacity=".65">
- <path d="M-100 155C240 -75 325 280 630 115S1120 20 1720 230" stroke="#1b1420" stroke-width="95"/>
+ <path d="M-100 155C240 -75 325 280 630 115S1120 20 1720 230" stroke="#171b2e" stroke-width="95"/>
  <path d="M-100 198C230 -30 330 320 640 150S1110 55 1710 270" stroke="url(#rose)" stroke-width="24"/>
- <path d="M-80 785C260 480 390 1000 785 700S1200 405 1650 825" stroke="#17121e" stroke-width="110"/>
+ <path d="M-80 785C260 480 390 1000 785 700S1200 405 1650 825" stroke="#14182b" stroke-width="110"/>
  <path d="M-100 860C285 540 410 1080 825 750S1210 460 1680 880" stroke="url(#rose)" stroke-width="34"/>
  <path d="M1210 -100C870 290 1540 280 1350 660S1290 900 1610 1100" stroke="#111521" stroke-width="115"/>
- <path d="M1280 -100C920 295 1600 295 1410 670S1340 900 1670 1100" stroke="#58647f" stroke-width="26"/>
+ <path d="M1280 -100C920 295 1600 295 1410 670S1340 900 1670 1100" stroke="#5274bc" stroke-width="26"/>
  <path d="M-80 455C135 590 270 180 490 435S740 915 1030 1050" stroke="#161622" stroke-width="65"/>
 </g>
 <rect width="1600" height="1000" fill="url(#shade)"/>
