@@ -23,3 +23,15 @@
 .theme span{width:26px;text-align:center;line-height:26px;color:var(--muted)}
 .theme[aria-checked="false"] span:first-child,.theme[aria-checked="true"] span:last-child{color:var(--ink)}
 @media(max-width:720px){.header{grid-template-columns:1fr auto;gap:10px}.header nav{grid-column:1;justify-content:flex-start;flex-wrap:wrap}.theme{grid-column:2}}
+
+.aboutGrid{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:start;margin-top:25px}
+.aboutCopy{color:var(--muted);font-size:15px;line-height:1.85;max-width:650px}
+.aboutCopy p+p{margin-top:16px}
+.aboutFacts{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:25px}
+.aboutFacts h3{font-size:19px;letter-spacing:-.03em;margin:7px 0}
+.aboutFacts p:not(.eyebrow){font-size:13px;color:var(--muted);line-height:1.7}
+.aboutFacts>div{border-top:1px solid var(--line);margin-top:20px;padding-top:20px}
+.stackIntro{color:var(--muted);font-size:14px;max-width:650px}
+.stack article .tags{margin-bottom:0}
+.stack article .tags li{font-size:12px;padding:5px 10px}
+@media(max-width:720px){.aboutGrid{grid-template-columns:1fr;gap:22px}}
