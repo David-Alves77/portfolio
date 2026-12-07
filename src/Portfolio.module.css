@@ -275,3 +275,6 @@
 .loaderInner>span{grid-row:1;font-size:clamp(27px,6vw,86px);font-weight:700;letter-spacing:-.065em;line-height:1.05;overflow-wrap:normal}
 .loaderInner strong{grid-row:1;font-size:clamp(40px,8vw,100px)}
 @media(max-width:420px){.loaderInner{gap:10px}.loaderInner>span{font-size:clamp(25px,7vw,32px)}.loaderInner strong{font-size:42px}}
+
+/* Raise the mobile loading layout by 10% of the visible viewport. */
+@media(max-width:720px){.loaderInner{padding-bottom:calc(10vh + 20px + env(safe-area-inset-bottom,0px));padding-bottom:calc(10dvh + 20px + env(safe-area-inset-bottom,0px))}.loaderTrack{bottom:calc(10vh + env(safe-area-inset-bottom,0px));bottom:calc(10dvh + env(safe-area-inset-bottom,0px))}}
