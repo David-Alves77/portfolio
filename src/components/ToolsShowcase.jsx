@@ -18,7 +18,7 @@ export default function ToolsShowcase({lang,t}){
  const [progress,setProgress]=useState(0)
  const [active,setActive]=useState(0)
  useEffect(()=>{
-   const media=window.matchMedia('(min-width: 760px) and (min-height: 650px) and (prefers-reduced-motion: no-preference)')
+   const media=window.matchMedia('(min-width: 320px) and (min-height: 650px) and (prefers-reduced-motion: no-preference)')
    let frame=0
    const update=()=>{
      frame=0
@@ -66,13 +66,14 @@ export default function ToolsShowcase({lang,t}){
    }else v.scrollTo({left:ratio*m.distance,behavior})
  }
  const pointerDown=e=>{
-   if(e.pointerType!=='mouse'||e.button!==0)return
-   dragging.current={x:e.clientX,start:viewport.current.scrollLeft,id:e.pointerId}
-   e.currentTarget.setPointerCapture(e.pointerId)
+   if(e.button!==0||(e.pointerType!=='mouse'&&!metrics.current.pinned))return
+   dragging.current={x:e.clientX,y:e.clientY,start:viewport.current.scrollLeft,id:e.pointerId,engaged:e.pointerType==='mouse'}
+   if(dragging.current.engaged)e.currentTarget.setPointerCapture(e.pointerId)
  }
  const pointerMove=e=>{
    const d=dragging.current,m=metrics.current
-   if(!d||!m.distance)return
+   if(!d||!m.distance||d.id!==e.pointerId)return
+   if(!d.engaged){if(Math.abs(e.clientX-d.x)<10||Math.abs(e.clientX-d.x)<Math.abs(e.clientY-d.y))return;d.engaged=true;e.currentTarget.setPointerCapture(e.pointerId)}
    const ratio=clamp((d.start+d.x-e.clientX)/m.distance,0,1)
    moveTo(ratio*(groups.length-1),true)
  }
