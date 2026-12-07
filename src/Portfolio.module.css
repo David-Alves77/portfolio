@@ -259,3 +259,13 @@
 /* Keep dark brand marks visible on both themes. */
 :global(html:not([data-theme="light"])) .toolLogo[data-monochrome="true"]{filter:brightness(0) invert(1)}
 :global(html[data-theme="light"]) .toolLogo[data-monochrome="true"]{filter:brightness(0)}
+
+/* Entry loading: a full-width progress line along the bottom edge. */
+.loader{display:flex;align-items:flex-end;justify-content:stretch}
+.loaderInner{width:100%;display:grid;grid-template-columns:1fr auto;align-items:end;gap:8px 24px;padding:0 32px calc(24px + env(safe-area-inset-bottom,0px))}
+.loaderInner>span{grid-column:1;grid-row:1;align-self:end;font-size:clamp(16px,2vw,24px)}
+.loaderInner strong{grid-column:2;grid-row:1 / 3;justify-self:end;align-self:end;font-size:clamp(46px,8vw,100px);line-height:1;margin:0;letter-spacing:-.07em}
+.loaderInner p{grid-column:1;grid-row:2;margin:0;font-size:12px}
+.loaderTrack{position:absolute;left:0;right:0;bottom:0;width:100%;height:5px;border-radius:0;direction:ltr}
+.loaderTrack>div{border-radius:0;background:var(--gradient)}
+@media(max-width:600px){.loaderInner{padding:0 20px calc(20px + env(safe-area-inset-bottom,0px));gap:6px 12px}.loaderTrack{height:4px}}
