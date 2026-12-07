@@ -24,5 +24,5 @@ export default function LoadingScreen({t,onDone}){
    frame=requestAnimationFrame(tick)
    return()=>{cancelAnimationFrame(frame);window.removeEventListener('load',loaded);document.body.style.overflow=oldOverflow}
  },[onDone])
- return <div className={s.loader}><div className={s.loaderInner}><span>David Alves<span className={s.loaderDot}>.</span></span><strong aria-hidden="true">{percent}<small>%</small></strong><div className={s.loaderTrack} role="progressbar" aria-label={t.loading} aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent}><div style={{width:percent+'%'}}/></div><p>{t.loading}</p></div></div>
+ return <div className={s.loader}><div className={s.loaderInner}><span>David Alves</span><strong aria-hidden="true">{percent}<small>%</small></strong><div className={s.loaderTrack} role="progressbar" aria-label={t.loading} aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent}><div style={{width:percent+'%'}}/></div></div></div>
 }
