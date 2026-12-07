@@ -89,3 +89,5 @@
 @media(max-width:900px){.header{grid-template-columns:1fr auto;gap:12px}.header nav{grid-column:1;justify-content:flex-start}.headerControls{grid-column:2}.toolGrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:720px){.header{grid-template-columns:1fr;gap:8px;border-radius:18px}.headerControls{grid-column:1;grid-row:1;justify-self:end}.header nav{grid-column:1;grid-row:2;justify-content:center;gap:clamp(12px,4vw,26px);padding-bottom:3px}.header nav a{font-size:12px}.toolsSticky{padding:40px 0 30px}.toolsHeading{align-items:flex-start}.toolsCounter{padding-top:17px}.toolPanel{padding:18px 12px}.toolGrid{grid-template-columns:repeat(3,minmax(0,1fr));min-height:0;gap:8px}.toolGrid li{min-height:98px}.toolLogo{width:42px;height:42px}.toolGrid li>span{font-size:11px}.panelHeading h3{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.toolsViewport{scroll-snap-type:x mandatory}.loaderTrack>div{transition:none}}
+
+@media(max-width:720px){.toolsSticky{top:116px}.toolsViewport[data-pinned=true]{touch-action:pan-y}.toolGrid li{min-height:88px}.toolLogo{width:38px;height:38px}}
