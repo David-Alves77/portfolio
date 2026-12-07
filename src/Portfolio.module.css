@@ -255,3 +255,7 @@
 .certList article small{font-size:11px;color:var(--accent);border:1px solid var(--line);border-radius:20px;padding:4px 10px}
 @media(max-width:849px){.experienceLayout{grid-template-columns:1fr;gap:0}.experienceCounter{display:none}.experienceList article{opacity:1;padding:28px 0}.certList article h3{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.experienceList article{opacity:1}}
+
+/* Keep dark brand marks visible on both themes. */
+:global(html:not([data-theme="light"])) .toolLogo[data-monochrome="true"]{filter:brightness(0) invert(1)}
+:global(html[data-theme="light"]) .toolLogo[data-monochrome="true"]{filter:brightness(0)}
